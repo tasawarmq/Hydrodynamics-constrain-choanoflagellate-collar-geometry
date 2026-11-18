@@ -31,3 +31,12 @@ The relation between these notebooks and the published 2026 figures has not been
 - A notebook-to-figure list, parameter values, software version, and reproducibility checks.
 
 No research notebooks or numerical datasets have been committed to this repository yet.
+
+
+## Recheck, 19 November 2026
+
+The biological table in this archive dates from 2023 and lists eight entries, rather than the 13 species/forms in the published comparison.
+
+One notebook has a September 2026 ZIP timestamp, but it is in `OLD Flux` and contains the earlier Brinkman/jump-stress parameter study. That timestamp does not identify it as a final-paper notebook.
+
+I found no confirmed source-to-figure match for the published radius-gap contours. Mathematica was not run for this check. The historical notebooks remain off GitHub until the final calculations and figure data can be identified.
