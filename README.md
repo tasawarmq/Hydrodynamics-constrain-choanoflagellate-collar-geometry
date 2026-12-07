@@ -8,4 +8,4 @@ https://doi.org/10.1103/vzxt-rpf8
 
 The Mathematica calculations were developed during my PhD at Macquarie University.
 
-See [INVENTORY.md](INVENTORY.md) for the earlier notebooks and the outstanding final-paper files.
+
