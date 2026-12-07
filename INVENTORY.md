@@ -3,7 +3,7 @@
 Source archive: `NBN Axisymetric Paper chk.zip`  
 Audit: 11 November 2026; recheck: 19 November 2026
 
-This inventory describes the historical axisymmetric calculations. The repository now contains a small, explicitly labelled prepublication notebook package; it is **not** a reproduction archive for the published 2026 paper.
+This inventory describes the historical axisymmetric calculations. It is not a reproduction archive for the published 2026 paper.
 
 ## Original archive
 
@@ -12,36 +12,39 @@ This inventory describes the historical axisymmetric calculations. The repositor
 - The nested ZIP contains 36 copies of files already present elsewhere.
 - 164 distinct project files were retained in the deduplicated audit.
 
-## Uploaded: June 2024 order notebooks
+## Order notebooks identified
 
-The two notebooks below were extracted from the deduplicated original-path archive and packaged without changing their contents:
-
-`prepublication_model_2024/june_11_order_notebooks.zip`
+The following June 11, 2024 notebooks are identified as the best-documented prepublication cylindrical NBN model in the archive:
 
 | Notebook | Contents identified in the notebook | Original size | SHA-256 |
 |---|---|---:|---|
 | `Cylindrical NBN problem First Order 11 June 2024.nb` | Zero-order and first-order solution material | 293,736 bytes | `8b97b9cb53d62614c1c532243d1cbbe7513313dd2f20c729673e60a1c1f72e1a` |
 | `Cylindrical NBN problem Second Order 11 June 2024.nb` | Zero-, first- and second-order solution material; includes a boundary-condition section | 646,808 bytes | `4016f79eb6b1c9ee1463823f0fca43853ba358a9aff9f0a096a1327f640374a6` |
 
-The source archive path for both files is:
+The original source path for both files is:
 
 `NBN Axisymetric Paper/C-TBT Mathematica Files/Paper Write-up Cylindrical 26-04-2024/New Start/General Solution and Different Orders/`
 
-The ZIP includes a README and a SHA-256 manifest. Its SHA-256 is:
+**Neither notebook has yet been committed to this GitHub repository.** The source files remain in the audited archive. The June 11 pair is a prepublication model, not a verified source for the final 2026 paper.
 
-`3feef925f76fabe626fc8c444793caa6c58452f7d5e7555f9b0f18d4239dc8ab`
+## Other order variants and supporting files identified
 
-These are the best-documented 2024 prepublication model notebooks identified in the archive. They were not executed during this upload and are not asserted to reproduce the final 2026 published figures.
+- `Cylindrical NBN problem First Order 26 May 2024.nb`.
+- `Cylindrical NBN problem Second Order 26 May 2024.nb`.
+- RAW first- and second-order cylindrical TBT notebooks dated 10, 14 and 20 May 2024.
+- `Cylindrical TBT problem Zero Order.nb`.
+- `Pressure finding for cylindrical problem.nb` — includes an earlier pressure attempt labelled as incorrect.
+- `Brinkmann_general_sol_05_01_23v2 (2).nb`.
+- `NBN-C Formulation Problem.pdf`.
+- `NBN-C Stream Function Form.pdf`.
 
-## Identified but not yet uploaded
+These files have been identified in the archive but have not been uploaded to this repository. Their relationship to the final published figures has not been verified.
 
-- `New Start/General Solution and Different Orders/Pressure finding for cylindrical problem.nb` — includes an earlier pressure attempt labelled as incorrect.
-- `New Start/General Solution and Different Orders/NBN-C Formulation Problem.pdf`.
-- `General Solution and Different Orders/NBN-C Stream Function Form.pdf`.
-- Earlier May 2024 first- and second-order variants.
-- Distinct flux and far-field-velocity notebooks, limiting-case checks, and `Biological Value Table.docx` (preliminary data only).
+## Additional calculations identified (not uploaded)
 
-Their relationship to the published 2026 figures has not been verified. The notebooks were not executed during the file audit.
+- Distinct flux and far-field-velocity notebooks.
+- Limiting-case checks.
+- `Biological Value Table.docx` (preliminary data only).
 
 ## Still needed for the published version
 
