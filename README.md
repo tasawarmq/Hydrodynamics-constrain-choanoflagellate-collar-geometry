@@ -1,6 +1,8 @@
 # Hydrodynamics constrain choanoflagellate collar geometry
 
-Research archive associated with the published study:
+Mathematica notebooks for the cylindrical NBN calculations and associated flux and far-field-velocity (FFV) plots.
+
+The repository accompanies:
 
 **T. Iqbal, C. Penington, C. Thomas and L. Koens**,  
 “Hydrodynamics constrain choanoflagellate collar geometry,”  
@@ -8,48 +10,26 @@ Research archive associated with the published study:
 
 [https://doi.org/10.1103/vzxt-rpf8](https://doi.org/10.1103/vzxt-rpf8)
 
-## Research context
+## Contents
 
-This project concerns the hydrodynamic analysis of choanoflagellate collar geometry. The associated paper reports the published study; this repository is intended to organise the underlying calculations and supporting research materials.
+| Notebook | Description |
+|---|---|
+| `Cylindrical NBN problem First Order 11 June 2024.nb` | Cylindrical NBN first-order calculation. |
+| `Cylindrical NBN problem Second Order 11 June 2024.nb` | Cylindrical NBN second-order calculation. |
+| `FFV Graph against Lower Boundary with Unit Viscosity and Different Jump Stress 02 June 2024.nb` | Far-field velocity plotted against lower-boundary position for different jump-stress values at unit viscosity. |
+| `FFV Graph against Viscosity and Zero Jump Stress (b) 07 June 2024.nb` | Far-field velocity plotted against viscosity at zero jump stress. |
+| `Flux C-TBT against Brinkman Zero Jump Stress and Different Viscosity.nb` | C-TBT flux calculations varying Brinkman parameter and viscosity at zero jump stress. |
+| `Flux C-TBT against Thickness Zero Jump Stress and Different Viscosity.nb` | C-TBT flux calculations varying layer thickness and viscosity at zero jump stress. |
 
-## Archive status
+## Requirements
 
-**This repository is not yet a complete reproduction package for the published 2026 article. The source Mathematica notebooks and numerical datasets have not yet been committed to GitHub.**
+The files are Wolfram Mathematica notebooks. The NBN and FFV notebooks were saved with Mathematica 13.1; the two flux notebooks were saved with Mathematica 12.3.
 
-The audited source archive, `NBN Axisymetric Paper chk.zip`, contains several generations of cylindrical NBN calculations. The June 11, 2024 first- and second-order notebooks are identified in the audit as the best-documented prepublication model in that archive. They are not the complete source of the published 2026 paper.
-
-The first-order notebook contains zero-order and first-order solution material. The second-order notebook contains zero-order, first-order and second-order solution material, including a boundary-condition section.
-
-See [INVENTORY.md](INVENTORY.md) for the archive structure, exact source paths, identified order variants, and the outstanding source-to-figure checks.
-
-## Calculations identified in the archive
-
-The audit identifies:
-
-- June 11, 2024 cylindrical NBN first- and second-order notebooks.
-- May 26, 2024 first- and second-order variants.
-- Earlier May 2024 RAW first- and second-order variants, together with a zero-order notebook.
-- A pressure-finding notebook that includes an earlier attempt labelled as incorrect.
-- NBN-C formulation and stream-function PDFs.
-- Distinct flux and far-field-velocity notebooks, limiting-case checks, and a preliminary biological-value table.
-
-These are archive findings, not claims that the files reproduce the final published figures. The notebooks were not executed during the file audit.
-
-## Reproducibility status and outstanding materials
-
-The following items are still needed before this repository can be described as a reproduction package for the published paper:
-
-1. Final source notebooks or scripts used for the published calculations.
-2. The final biological comparison table covering 13 species/forms, with measurements and source references.
-3. Notebooks, scripts and data used to generate the published contour figures (Figs. 2–4).
-4. A mapping from each source file to the corresponding figure or result, including parameter values.
-5. The Mathematica version and documented reproduction checks for the final calculations.
-
-The November 2026 inventory recheck found that the available biological table dates from 2023 and contains eight entries, rather than the 13 species/forms in the published comparison. No confirmed source-to-figure mapping for the published radius-gap contours was found. Mathematica was not run during that audit.
+Open the relevant `.nb` file in Wolfram Mathematica to inspect and run the calculations.
 
 ## Citation
 
-If you refer to the published research, please cite the journal article:
+If you use these materials, please cite the associated article:
 
 ```bibtex
 @article{Iqbal2026ChoanoflagellateCollar,
@@ -62,7 +42,3 @@ If you refer to the published research, please cite the journal article:
   doi     = {10.1103/vzxt-rpf8}
 }
 ```
-
-## Access and reuse
-
-This repository remains private. No reuse licence has been assigned. Keep it private until the final research materials have been checked, the intended public release has been approved, and an appropriate licence has been selected.
