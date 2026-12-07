@@ -10,36 +10,30 @@ Research archive associated with the published study:
 
 ## Research context
 
-This project concerns the hydrodynamic analysis of choanoflagellate collar geometry. The associated paper reports the published study; this repository organises available historical calculations and supporting research materials.
+This project concerns the hydrodynamic analysis of choanoflagellate collar geometry. The associated paper reports the published study; this repository is intended to organise the underlying calculations and supporting research materials.
 
 ## Archive status
 
-**This repository is not yet a complete reproduction package for the published 2026 article.**
+**This repository is not yet a complete reproduction package for the published 2026 article. The source Mathematica notebooks and numerical datasets have not yet been committed to GitHub.**
 
-The two best-documented June 2024 cylindrical NBN order notebooks identified in the audited source archive have now been added under [prepublication_model_2024/](prepublication_model_2024/). Download the [June 2024 first- and second-order notebook archive](prepublication_model_2024/june_11_order_notebooks.zip) and consult its README and SHA-256 manifest.
+The audited source archive, `NBN Axisymetric Paper chk.zip`, contains several generations of cylindrical NBN calculations. The June 11, 2024 first- and second-order notebooks are identified in the audit as the best-documented prepublication model in that archive. They are not the complete source of the published 2026 paper.
 
-These are **2024 prepublication model files**, not the complete source of the published 2026 paper. They have been preserved as supplied and were not executed as part of this upload. No correspondence between these notebooks and the final published figures is asserted.
+The first-order notebook contains zero-order and first-order solution material. The second-order notebook contains zero-order, first-order and second-order solution material, including a boundary-condition section.
 
-The source archive audit recorded:
-
-- 242 file entries: 234 Mathematica notebooks, 5 PDFs, 1 DOCX file, 1 .m file and 1 nested ZIP archive.
-- 38 groups of byte-identical duplicates, including 77 repeated entries in the main ZIP.
-- 164 distinct project files retained in the deduplicated audit.
-
-See [INVENTORY.md](INVENTORY.md) for provenance, the uploaded notebook details, and the remaining materials.
+See [INVENTORY.md](INVENTORY.md) for the archive structure, exact source paths, identified order variants, and the outstanding source-to-figure checks.
 
 ## Calculations identified in the archive
 
-The June 11 first-order notebook contains zero-order and first-order solution material. The June 11 second-order notebook contains zero-order, first-order and second-order solution material, including a boundary-condition section.
+The audit identifies:
 
-Other identified materials are not yet included in this repository:
-
-- The earlier pressure-finding notebook, which includes an attempt labelled as incorrect in the source archive.
+- June 11, 2024 cylindrical NBN first- and second-order notebooks.
+- May 26, 2024 first- and second-order variants.
+- Earlier May 2024 RAW first- and second-order variants, together with a zero-order notebook.
+- A pressure-finding notebook that includes an earlier attempt labelled as incorrect.
 - NBN-C formulation and stream-function PDFs.
-- Earlier May 2024 order variants.
 - Distinct flux and far-field-velocity notebooks, limiting-case checks, and a preliminary biological-value table.
 
-Their relationship to the final published calculations and figures has not been verified.
+These are archive findings, not claims that the files reproduce the final published figures. The notebooks were not executed during the file audit.
 
 ## Reproducibility status and outstanding materials
 
